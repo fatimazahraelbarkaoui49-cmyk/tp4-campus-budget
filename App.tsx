@@ -111,7 +111,6 @@ export default function App() {
   setErreur('');
   setIdModification(null);
 };
-// Annuler la modification
 const annulerModification = () => {
   setLibelle('');
   setMontant('');
