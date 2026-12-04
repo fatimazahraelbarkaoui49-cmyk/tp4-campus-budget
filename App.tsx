@@ -36,7 +36,7 @@ export default function App() {
 
   const [prochainId, setProchainId] = useState(5);
 
-  // Vérifier les informations saisies
+  
   const verifierSaisie = (): number | null => {
     const nom = libelle.trim();
 
@@ -68,7 +68,7 @@ export default function App() {
     return valeur;
   };
 
-  // Ajouter une nouvelle dépense
+ 
   const ajouterDepense = () => {
   const resultat = verifierSaisie();
 
@@ -144,12 +144,10 @@ const supprimerDepense = (id: number) => {
     setErreur('');
   }
 };
-   // Filtrer les dépenses affichées
 const depensesAffichees =
   filtre === 'Toutes'
     ? depenses
     : depenses.filter(depense => !depense.validee);
-  // Calcul des statistiques
   const nombreDepenses = depenses.length;
 
   const montantTotal = depenses.reduce(
@@ -174,7 +172,6 @@ const depensesAffichees =
       <Text style={styles.title}>CampusBudget</Text>
       <Text style={styles.subtitle}>Mes dépenses étudiantes</Text>
 
-      {/* Formulaire */}
       <View style={styles.form}>
         <TextInput
           style={styles.input}
@@ -239,7 +236,6 @@ const depensesAffichees =
 )}
       </View>
 
-      {/* Statistiques */}
       <View style={styles.statsContainer}>
         <Text style={styles.statsTitle}>Statistiques</Text>
 
@@ -270,7 +266,6 @@ const depensesAffichees =
         )}
       </View>
 
-      {/* Liste des dépenses */}
       <Text style={styles.sectionTitle}>Mes dépenses</Text>
        
 <View style={styles.categories}>
